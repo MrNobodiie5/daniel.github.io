@@ -183,7 +183,6 @@
     <!-- Carrusel de Fotografías -->
     <div class="carousel-container" aria-label="Galería de recuerdos 2026">
       <div class="carousel-track" id="carouselTrack">
-        <!-- REEMPLAZA LOS 'src' CON TUS IMÁGENES: ej. src="img/foto1.jpg" -->
         <div class="carousel-slide">
           <img src="fotos/1.jpeg" alt="Recuerdo 1">
         </div>
@@ -234,10 +233,10 @@
     <div class="carousel-container">
       <div class="carousel-track">
         <div class="carousel-slide">
-          <img src="https://picsum.photos/800/400?random=4" alt="Futuro 1">
+          <img src="fotos/10.jpeg" alt="Futuro 1">
         </div>
         <div class="carousel-slide">
-          <img src="https://picsum.photos/800/400?random=5" alt="Futuro 2">
+          <img src="fotos/11.jpeg" alt="Futuro 2">
         </div>
       </div>
     </div>
@@ -638,7 +637,7 @@
     ctx.save();
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
-    ctx.font = '600 ' + Math.floor(Math.min(W, H) * 0.08) + 'px "Cormorant Garamond", Georgia, serif';
+    ctx.font = '2 ' + Math.floor(Math.min(W, H) * 0.08) + 'px "Cormorant Garamond", Georgia, serif';
     ctx.fillStyle = 'rgba(244,232,255,0.88)';
     ctx.fillText(label, W / 2, H * 0.92);
     ctx.restore();
