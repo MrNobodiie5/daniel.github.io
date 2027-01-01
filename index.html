@@ -422,7 +422,7 @@ button[aria-label*='clock gallery' i]{display:none!important}
       if (s.life <= 0 || s.y > H + 40) sparks.splice(i, 1);
     }
     // soft cap so TV stays smooth
-    if (sparks.length > 4200) sparks.splice(0, sparks.length - 4200);
+    if (sparks.length > 800) sparks.splice(0, sparks.length - 800);
   }
 
   function drawScene(now, dt) {
@@ -456,10 +456,10 @@ button[aria-label*='clock gallery' i]{display:none!important}
 
     // ambient drizzle of small shells between seconds
     ambientAcc += dt;
-    var ambientRate = 520 - m * 3.5; // gently denser later in the hour
+    var ambientRate = 3000; // gently denser later in the hour
     if (ambientAcc > ambientRate) {
       ambientAcc = 0;
-      if (rockets.length < 14 + h12) {
+      if (rockets.length < 4) {
         launchRocket({
           power: frand(0.45, 0.9),
           kind: pick(m > 25 ? ['willow', 'glitter', 'brocade', 'peony', 'ring'] : SHELL_KINDS)
