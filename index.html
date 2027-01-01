@@ -316,9 +316,9 @@
     }
 
     ambientAcc += dt;
-    if (ambientAcc > 4000) { // Ambientación más lenta (5 segundos)
+    if (ambientAcc > 9000) { // Ambientación
       ambientAcc = 0;
-      if (rockets.length < 3) {
+      if (rockets.length < 7) {
         launchRocket({ power: frand(0.45, 0.8), kind: pick(SHELL_KINDS) });
       }
     }
