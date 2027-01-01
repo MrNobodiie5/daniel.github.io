@@ -348,14 +348,14 @@ button[aria-label*='clock gallery' i]{display:none!important}
       ty: secondY,
       kind: mainKind,
       palette: mainPal,
-      power: 0.9 + h12 * 0.025,
+      power: 0.4,
       hourMarks: h12,
       isTimekeeper: true
     });
     // Decorative punctuation leaves enough space to read the timekeeper.
-    if (s > 0 && s % 15 === 0) barrage(now, 3, 0.45);
+    if (s > 0 && s % 15 === 0) barrage(now, 1, 0.45);
     // top of minute finale
-    if (s === 0) barrage(now, 5 + Math.floor(h12 / 4), 0.48);
+    if (s === 0) barrage(now, 2 0.48);
   }
 
   function updateRockets() {
